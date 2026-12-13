@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Halle">
+  <circle cx="64" cy="64" r="64" fill="#0f766e"/>
+  <rect x="34" y="36" width="60" height="56" rx="6" fill="none" stroke="#f4f1ea" stroke-width="4"/>
+  <path d="M46 48h8v12h12V48h8v32h-8V68H54v12h-8V48z" fill="#f4f1ea"/>
+</svg>
